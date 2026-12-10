@@ -1,4 +1,4 @@
-coverage==7.15.4
+coverage==7.17.4
 ipaddr==2.2.0
-pytest-cov==4.1.0
+pytest-cov==7.1.0
 
